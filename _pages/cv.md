@@ -5,53 +5,40 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+[Download my CV]({{ "/assets/2210-cv.pdf" | relative_url }}) in PDF format.
 
 
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+Studying the core mechanical engineering curriculum while pursuing a minor in electrical engineering, aiming for a concentration in mechatronics.
 
 ---
 
 ## Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  Graduation: May, 2029
 
 ---
 
 ## Skills
 - **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
-
----
-
-## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- **Programming:** Java, Python, C++  
+- **Tools:** 3D Printing, Laser Cutting, Breadboard Circuit Design  
 
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
-
----
-
-## Achievements & Certifications
-- Certification, issuing organization, year  
+- **Student Tutor, self-employed**  
+  Sept. 2024 to present  
+  - Taught AP physics, honors biology and chemistry, mathematics through precalculus, history, and SAT/PSAT prep 
+  - Prepared students for major standardized and class exams, constructed practice plans, provided feedback on practice  
 
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+- Assistant Musical Director of the Chordials A Capella group.
 
 ---
 
